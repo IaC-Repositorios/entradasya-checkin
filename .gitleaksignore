@@ -1,0 +1,2 @@
+# Falso positivo en placeholder de .env.example en el commit inicial
+b843a03cac61a5e71b50e9334dca656b0cb092b1:.env.example:generic-api-key:3
